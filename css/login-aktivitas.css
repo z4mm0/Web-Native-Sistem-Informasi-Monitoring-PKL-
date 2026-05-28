@@ -1,0 +1,144 @@
+/* ===== FONT & RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  color: #333;
+}
+
+/* ===== CONTAINER UTAMA ===== */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* ===== CARD ===== */
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+  width: 100%;
+}
+
+/* ===== TITLE ===== */
+.aktivitas-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* ===== LABEL INPUT ===== */
+label {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* ===== INPUT, TEXTAREA, SELECT ===== */
+input,
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: .2s;
+  background: #fafafa;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #c1121f;
+  background: #fff;
+}
+
+/* ===== TEXTAREA ===== */
+textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+/* ===== FILE INPUT WRAPPER ===== */
+.file-area {
+  border: 2px dashed #bbb;
+  border-radius: 8px;
+  padding: 16px;
+  text-align: center;
+  background: #fff;
+}
+
+.file-area:hover {
+  border-color: #c1121f;
+}
+
+/* ===== BUTTON WRAPPER ===== */
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+/* ===== BUTTON STYLES ===== */
+button, .btn {
+  cursor: pointer;
+  padding: 12px 28px;
+  border-radius: 6px;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Merah */
+.btn-red {
+  background: #d90429;
+  color: white;
+}
+
+.btn-red:hover {
+  background: #b6011f;
+}
+
+/* Abu (Cancel) */
+.btn-grey {
+  background: #bfbfbf;
+  color: black;
+}
+
+.btn-grey:hover {
+  background: #a5a5a5;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+
+  .aktivitas-title {
+    font-size: 24px;
+  }
+
+  button, .btn {
+    width: 100%;
+  }
+
+  .btn-row {
+    flex-direction: column;
+  }
+}
